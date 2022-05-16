@@ -18,18 +18,24 @@ La documentación es uy completa y bastante clara
 ### Contras
 El manejo de excepciones no ayuda atener un buen flujo de desarrollo
 
-## Resemble
+## ResembleJS
 
 ### Pros
-Buena documentación, bastantes ejemplos
+- Buena documentación, bastantes ejemplos
+- Permite el total manejo de como sucede la prueba de regresión visual
 
 ### Contras
-La comparación depende mucho del delta de tolerancia, no es siempre confiable
+- La comparación depende mucho del delta de tolerancia, no es siempre confiable
+- No viene con instrucciones para la generación de un reporte genérico 
 
-## Backstop
+## BackstopJS
 
 ### Pros
-Genera los reportes automáticamente
+- Genera los reportes automáticamente
+- Permite la comparación de imagenes, no solamente de sitios web
 
 ### Contras
-Poca documentación, comando no referenciados claramente 
+- Poca documentación, comando no referenciados claramente 
+- Puede ser complicado intentar modificar el flujo de la prueba dado que es una herramienta menos flexible al cambio
+
+
